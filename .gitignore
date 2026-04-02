@@ -1,0 +1,5 @@
+kiwoom-mcp/node_modules/
+kiwoom-mcp/dist/
+result/
+*.env
+.env*
