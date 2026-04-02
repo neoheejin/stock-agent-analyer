@@ -1,0 +1,3 @@
+[submodule "kiwoom-mcp"]
+	path = kiwoom-mcp
+	url = https://github.com/kwonsw812/kiwoom-mcp.git
